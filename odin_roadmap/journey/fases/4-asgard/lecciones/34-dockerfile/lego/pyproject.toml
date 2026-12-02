@@ -1,0 +1,11 @@
+[project]
+name = "hola-asgard"
+version = "0.1.0"
+description = "Lego 34: API mínima para contenerizar"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["fastapi>=0.115", "uvicorn>=0.32"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

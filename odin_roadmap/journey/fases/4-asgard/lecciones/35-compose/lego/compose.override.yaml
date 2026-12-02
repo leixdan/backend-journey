@@ -1,0 +1,13 @@
+# compose.override.yaml — SOLO desarrollo. `docker compose up` lo aplica automáticamente.
+services:
+  db:
+    ports:
+      - "5433:5432"            # para conectarte con psql desde tu máquina
+
+  api:
+    command: ["fastapi", "dev", "src/bifrost/main.py", "--host", "0.0.0.0"]
+    volumes:
+      - ./src:/app/src:ro      # tus cambios se ven sin reconstruir
+    environment:
+      BIFROST_LOG_LEVEL: DEBUG
+      BIFROST_ENTORNO: desarrollo

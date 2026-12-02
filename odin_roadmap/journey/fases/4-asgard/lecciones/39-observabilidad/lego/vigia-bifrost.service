@@ -1,0 +1,10 @@
+# ~/.config/systemd/user/vigia-bifrost.service  (en el servidor, usuario deploy)
+[Unit]
+Description=Vigía de bifrost-api
+
+[Service]
+Type=oneshot
+Environment=URL_SALUD=http://localhost:8000/health
+Environment=UMBRAL_DISCO=85
+# Environment=NTFY_TOPIC=tu-tema-secreto-largo
+ExecStart=%h/.local/bin/vigia.sh

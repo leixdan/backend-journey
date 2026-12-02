@@ -1,0 +1,7 @@
+# ~/.config/systemd/user/respaldo-odin.service
+[Unit]
+Description=Respaldo de la base odin
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/respaldar.sh odin %h/respaldos 7
