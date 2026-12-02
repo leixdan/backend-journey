@@ -114,11 +114,11 @@ Trabaja dentro de `practica/`.
 
 ## ✅ Checklist "lo domino"
 
-- [ ] Navego con `cd`, `ls`, `pwd` sin pensar y distingo rutas absolutas y relativas
-- [ ] Creo, copio, muevo y borro archivos y carpetas desde la terminal
+- [x] Navego con `cd`, `ls`, `pwd` sin pensar y distingo rutas absolutas y relativas
+- [x] Creo, copio, muevo y borro archivos y carpetas desde la terminal
 - [ ] Leo y cambio permisos con `chmod` (letras y números)
-- [ ] Uso `|`, `>`, `>>` y `2>` y sé qué es stdout y stderr
-- [ ] Busco con `grep` y `find`
+- [x] Uso `|`, `>`, `>>` y `2>` y sé qué es stdout y stderr
+- [x] Busco con `grep` y `find`
 
 ## 🔗 Para profundizar
 

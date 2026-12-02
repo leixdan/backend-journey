@@ -1,0 +1,12 @@
+practica/reino/
+├── asgard
+│   └── logs
+│       └── archivo.log
+├── jotunheim
+│   └── logs
+│       └── archivo.log
+└── midgard
+    └── logs
+        └── archivo.log
+
+7 directories, 3 files
