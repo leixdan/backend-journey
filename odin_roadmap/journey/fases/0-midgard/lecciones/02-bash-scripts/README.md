@@ -143,11 +143,11 @@ Profesionaliza tu script de actualización. Crea `practica/actualizar.sh` partie
 
 ## ✅ Checklist "lo domino"
 
-- [ ] Escribo scripts con shebang, `set -euo pipefail` y función `main`
-- [ ] Uso variables con comillas, argumentos y valores por defecto
+- [x] Escribo scripts con shebang, `set -euo pipefail` y función `main`
+- [x] Uso variables con comillas, argumentos y valores por defecto
 - [ ] Escribo `if`, `for`, `while` y `case` sin buscar la sintaxis
-- [ ] Mis funciones devuelven códigos de salida y los errores van a stderr
-- [ ] Paso mis scripts por `shellcheck`
+- [x] Mis funciones devuelven códigos de salida y los errores van a stderr
+- [x] Paso mis scripts por `shellcheck`
 
 ## 🔗 Para profundizar
 

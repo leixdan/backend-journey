@@ -22,3 +22,19 @@
 
 **Ánimo (1–5):**
 4 - Porque ando enfermo pero rockeando
+
+## 2026-12-04
+
+**Lección / proyecto:**
+
+**Qué aprendí (explicado simple):**
+- Aprendí la importancia de `set -euo pipefail`, que se pueden usar funciones tal como en programas, uso de argumentos en el script y reforcé mis comandos de linux.
+
+**Qué me trabó y cómo lo resolví:**
+- Me confindía un poco el uso de `$` para las variables y los argumentos, pero cobró sentido y lo pude entender al final a base de práctica y preguntando pistas con la IA.
+
+**Siguiente paso:**
+- Seguir realizando scripts para mis actividades personales, investigar y engrosar los que ya tenga.
+
+**Ánimo (1–5):**
+- 3, es viernes y ando cansadón de la semana
