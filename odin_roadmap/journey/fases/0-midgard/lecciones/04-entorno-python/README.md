@@ -120,11 +120,11 @@ En `practica/`:
 
 ## ✅ Checklist "lo domino"
 
-- [ ] Creo proyectos con `uv init --package` y agrego dependencias con `uv add`
-- [ ] Sé qué es `pyproject.toml`, `uv.lock` y `.venv`, y cuáles van a Git
-- [ ] Corro `ruff check`, `ruff format` y `pytest` con `uv run`
+- [x] Creo proyectos con `uv init --package` y agrego dependencias con `uv add`
+- [x] Sé qué es `pyproject.toml`, `uv.lock` y `.venv`, y cuáles van a Git
+- [x] Corro `ruff check`, `ruff format` y `pytest` con `uv run`
 - [ ] Escribo una función con *type hints* y su test
-- [ ] Escribo un README con las 4 secciones básicas
+- [x] Escribo un README con las 4 secciones básicas
 
 ## 🔗 Para profundizar
 
