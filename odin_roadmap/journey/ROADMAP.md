@@ -5,19 +5,19 @@ Marca cada semana cuando la termines.
 
 | Sem | Fechas | Fase | Lecciones | Fin de semana |
 |---|---|---|---|---|
-| 1 | 1 – 6 dic | ᚠ Midgard | 01 Terminal · 02 Bash I · 03 Git · 04 Entorno Python | Proyecto `runa` |
-| 2 | 7 – 13 dic | ᚺ Huginn | 05 Tipos y control · 06 Funciones y tests · 07 Colecciones · 08 Errores y archivos | Ejercicios integradores |
-| 3 | 14 – 20 dic | ᚺ Huginn | 09 Módulos · 10 POO y dataclasses · 11 Ramas y PRs · 12 Calidad (+Bash) | Proyecto `draupnir` |
-| 4 | 21 – 27 dic | ᛗ Mímir | 13 PostgreSQL · 14 SELECT · 15 Modelado · 16 JOINs | Modelo de la biblioteca 🎄 |
-| 5 | 28 dic – 3 ene | ᛗ Mímir | 17 Agregaciones y CTEs · 18 Índices y transacciones · 19 Python + SQL · 20 Bash: backups | Proyecto `mimir-biblioteca` |
-| 6 | 4 – 10 ene | ᛒ Bifröst | 21 HTTP/REST · 22 FastAPI · 23 Pydantic · 24 CRUD + tests | Hito 1: CRUD en memoria |
-| 7 | 11 – 17 ene | ᛒ Bifröst | 25 SQLAlchemy · 26 Alembic · 27 Capas · 28 Errores y logging | Hito 2: API + PostgreSQL |
-| 8 | 18 – 24 ene | ᛒ Bifröst | 29 Auth JWT · 30 Tests de integración · 31 Configuración · 32 Documentar | Proyecto `bifrost-api` |
-| 9 | 25 – 31 ene | ᚨ Asgard | 33 Docker · 34 Dockerfile · 35 Compose · 36 GitHub Actions | Hito: API en Compose + CI |
-| 10 | 1 – 7 feb | ᚨ Asgard | 37 SSH y servidor · 38 Bash: deploy · 39 Observabilidad · 40 Git avanzado | Deploy a tu Ubuntu Server |
-| 11 | 8 – 14 feb | ᚱ Ragnarök | 41 Diseño y planificación · 42 Revisión de código | Sprint 1 de `heimdall` |
-| 12 | 15 – 21 feb | ᚱ Ragnarök | 43 Portafolio · 44 Siguientes pasos | Sprint 2 + release v1.0.0 |
-| 13 | 22 feb – 1 mar | 🛡️ Colchón | Pendientes, repasos, pulir portafolio | 🎉 Fin del journey |
+| 1 | 1 – 13 dic | ᚠ Midgard | 01 Terminal · 02 Bash I · 03 Git · 04 Entorno Python | Proyecto `runa` |
+| 2 | 14 - 20 dic | ᚺ Huginn | 05 Tipos y control · 06 Funciones y tests · 07 Colecciones · 08 Errores y archivos | Ejercicios integradores |
+| 3 | 21 – 27 dic | ᚺ Huginn | 09 Módulos · 10 POO y dataclasses · 11 Ramas y PRs · 12 Calidad (+Bash) | Proyecto `draupnir` |
+| 4 | 28 – 3 ene | ᛗ Mímir | 13 PostgreSQL · 14 SELECT · 15 Modelado · 16 JOINs | Modelo de la biblioteca 🎄 |
+| 5 | 4 ene - 10 ene | ᛗ Mímir | 17 Agregaciones y CTEs · 18 Índices y transacciones · 19 Python + SQL · 20 Bash: backups | Proyecto `mimir-biblioteca` |
+| 6 | 11 – 17 ene | ᛒ Bifröst | 21 HTTP/REST · 22 FastAPI · 23 Pydantic · 24 CRUD + tests | Hito 1: CRUD en memoria |
+| 7 | 18 – 24 ene | ᛒ Bifröst | 25 SQLAlchemy · 26 Alembic · 27 Capas · 28 Errores y logging | Hito 2: API + PostgreSQL |
+| 8 | 25 – 31 ene | ᛒ Bifröst | 29 Auth JWT · 30 Tests de integración · 31 Configuración · 32 Documentar | Proyecto `bifrost-api` |
+| 9 | 1 – 7 feb | ᚨ Asgard | 33 Docker · 34 Dockerfile · 35 Compose · 36 GitHub Actions | Hito: API en Compose + CI |
+| 10 | 8 – 14 feb | ᚨ Asgard | 37 SSH y servidor · 38 Bash: deploy · 39 Observabilidad · 40 Git avanzado | Deploy a tu Ubuntu Server |
+| 11 | 15 – 21 feb | ᚱ Ragnarök | 41 Diseño y planificación · 42 Revisión de código | Sprint 1 de `heimdall` |
+| 12 | 22 feb –  28 feb | ᚱ Ragnarök | 43 Portafolio · 44 Siguientes pasos | Sprint 2 + release v1.0.0 |
+| 13 | 1 mar – 7 mar | 🛡️ Colchón | Pendientes, repasos, pulir portafolio | 🎉 Fin del journey |
 
 ## 🎄 Fiestas
 
